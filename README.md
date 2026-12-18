@@ -1,5 +1,4 @@
 # Python OOP Concepts:
-<br>
 Welcome to my Object-Oriented Programming (OOP) in Python repository. This repo serves as a structured collection of Python scripts demonstrating core OOP principles, practical examples, and real-world use cases.
 <br>
 
