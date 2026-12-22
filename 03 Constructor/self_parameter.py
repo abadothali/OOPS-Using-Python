@@ -1,3 +1,5 @@
+# Self Parameter:
+
 """
 Q) What is self parameter??
 -> self is a reference parameter. it's point curent object.
@@ -7,6 +9,8 @@ Q) What is self parameter??
 
 """
 
+
+# Class:
 class A:
 
     # Class Variables
@@ -14,14 +18,23 @@ class A:
 
     # Constructor
     def __init__(self,name):
+        # Object variables
         self.name = name
         roll = 30
         print("College Name: ",self.college)
         print("Name: ",self.name)
 
-        # OR we can print like this
+        # OR we can print role and name like this, becuse name and role are local variabes.
         print("Name: ",name)
         print("Roll: ",roll)
 
+        # we can't - it's throws an error.
+        # print("college name:",college)
+
+        # here need self parameter.
+        print("College Name:",self.college)
+
+
+# Object:
 obj = A("Abadoth Ali Khan")
 
