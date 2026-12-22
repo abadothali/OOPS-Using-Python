@@ -1,14 +1,15 @@
-# Access data and method using object.
+# Access data and method using object:
 
 # Class:
 class A:
 
-    # Class variables
+    # Class Variables
     name = "monirul"
     age = 25
 
     # Constructor
     def __init__(self,course,roll):
+        # Instance | Object variables
         self.course = course
         self.roll = roll
 
