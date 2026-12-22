@@ -2,7 +2,7 @@
 
 """
 Q) What is Oop??
--> Oop stand for object oriented programming.
+-> Oop stand for Object Oriented Programming.
 -> It is a programming approach, based on class and object.
 -> In simple language oop is the method to represent 'real world entity' in programming.
 
@@ -20,3 +20,5 @@ Q) Oop Features??
 -> Abstractions
 
 """
+
+
