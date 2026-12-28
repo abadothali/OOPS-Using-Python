@@ -11,6 +11,7 @@ Q) Types of inheritance??
 -> Multiple inheritance.
 -> Hierarchical Inheritance.
 -> Hybrid Inheritance.
+
 """
 
 

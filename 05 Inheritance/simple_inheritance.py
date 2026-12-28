@@ -4,7 +4,7 @@
 Q) What is simple inheritance??
 -> Simple inheritance is nothing but which containt only one parent class and only one child class.
 -> Access parent class property and methods in child class.
--> Think like Father ---> Son1.
+-> Think like: Father ---> Son1.
 
 """
 
